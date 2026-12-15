@@ -1,0 +1,30 @@
+{
+  "name": "clientes-lake-cdc",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "publication.autocreate.mode": "disabled",
+    "database.user": "replicator",
+    "database.dbname": "bigdata",
+    "slot.name": "dbz_clientes_lake_slot",
+    "slot.drop.on.stop": "false",
+    "tasks.max": "1",
+    "publication.name": "dbz_clientes_lake_pub",
+    "database.port": "5432",
+    "plugin.name": "pgoutput",
+    "tombstones.on.delete": "false",
+    "topic.prefix": "bigdata.cdc",
+    "decimal.handling.mode": "string",
+    "database.hostname": "postgres",
+    "database.password": "replpass",
+    "name": "clientes-lake-cdc",
+    "table.include.list": "public.clientes_lake",
+    "snapshot.mode": "initial"
+  },
+  "tasks": [
+    {
+      "connector": "clientes-lake-cdc",
+      "task": 0
+    }
+  ],
+  "type": "source"
+}

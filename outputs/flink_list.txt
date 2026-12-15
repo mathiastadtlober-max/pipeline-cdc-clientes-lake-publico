@@ -1,0 +1,5 @@
+Waiting for response...
+------------------ Running/Restarting Jobs -------------------
+15.12.2026 00:03:47 : 0839b64cb4fe5e3ecca865faa8b15f04 : g1_pipeline - CDC clientes_lake -> bronze (Alarik) (RUNNING)
+--------------------------------------------------------------
+No scheduled jobs.

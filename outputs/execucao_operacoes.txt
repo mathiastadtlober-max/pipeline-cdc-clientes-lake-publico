@@ -1,0 +1,6 @@
+Arquivo gerado: sql/03_operacoes.sql
+  id atualizado 5x: 414
+  id atualizado 3x e excluído: 527
+180 comandos executados.
+PostgreSQL agora: COUNT = 1020 | SUM(total_gasto) = 6477331.32
+

@@ -1,0 +1,19 @@
+Execução: 2026-12-14 21:06:13 (America/Sao_Paulo)
+Bronze: 1 arquivos | 1000 eventos
+Eventos por op: {'r': 1000, 'c': 0, 'u': 0, 'd': 0}
+Ids distintos: 1000 | excluídos (último evento 'd'): 0
+Silver gravada: s3://datalake/silver/clientes_lake/dt=2026-12-14/clientes.parquet (1000 linhas)
+
+=== Validação ===
+                 COUNT      SUM(total_gasto)
+PostgreSQL        1000            6298375.30
+Silver            1000            6298375.30
+Resultado: OK — silver bate com o PostgreSQL
+
+=== PostgreSQL: SELECT COUNT(*), SUM(total_gasto) FROM public.clientes_lake; ===
+ count |    sum     
+-------+------------
+  1000 | 6298375.30
+(1 row)
+
+
