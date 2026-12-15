@@ -1,0 +1,11 @@
+# Dependências dos scripts que rodam no seu computador (host)
+faker>=24.0
+psycopg2-binary>=2.9
+boto3>=1.34
+pyarrow>=14.0
+pandas>=2.0
+python-dotenv>=1.0
+
+# Dentro dos containers do Flink (já vêm pyflink + pyarrow); instalar só o boto3:
+#   docker exec -it flink-jobmanager  pip install boto3
+#   docker exec -it flink-taskmanager pip install boto3
